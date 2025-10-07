@@ -1,0 +1,395 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سيرتي الذاتية – سلمان المطيري</title>
+  <style>
+•	{
+      Margin: 0;
+      Padding: 0;
+      Box-sizing: border-box;
+      Font-family: "Cairo", sans-serif;
+    }
+
+    Body {
+      Background: #0b0b16;
+      Color: #fff;
+      Scroll-behavior: smooth;
+    }
+
+    Header {
+      Background: linear-gradient(135deg, #6a00f4, #00d4ff);
+      Text-align: center;
+      Padding: 100px 20px;
+      Position: relative;
+      Box-shadow: 0 0 40px #00d4ff;
+    }
+
+    Header img {
+      Width: 170px;
+      Height: 170px;
+      Border-radius: 50%;
+      Border: 4px solid #fff;
+      Box-shadow: 0 0 25px rgba(255,255,255,0.5);
+      Animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    Header h1 {
+      Font-size: 36px;
+      Margin-top: 20px;
+    }
+
+    Header p {
+      Font-size: 18px;
+      Color: #f5f5f5;
+      Opacity: 0.9;
+    }
+
+    Nav {
+      Background: #15152b;
+      Padding: 15px;
+      Display: flex;
+      Justify-content: center;
+      Gap: 25px;
+      Position: sticky;
+      Top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #00d4ff;
+    }
+
+    Nav a {
+      Color: #00d4ff;
+      Text-decoration: none;
+      Font-weight: bold;
+      Transition: color 0.3s;
+    }
+
+    Nav a:hover {
+      Color: #fff;
+    }
+
+    Section {
+      Padding: 80px 20px;
+      Max-width: 1000px;
+      Margin: auto;
+      Text-align: center;
+    }
+
+    H2 {
+      Color: #00d4ff;
+      Font-size: 28px;
+      Margin-bottom: 25px;
+      Position: relative;
+    }
+
+    H2::after {
+      Content: "";
+      Display: block;
+      Width: 80px;
+      Height: 3px;
+      Background: #00d4ff;
+      Margin: 10px auto;
+      Border-radius: 5px;
+    }
+
+    P {
+      Color: #ccc;
+      Font-size: 17px;
+      Line-height: 1.9;
+    }
+
+    /* ==== SKILLS ==== */
+    .skills {
+      Text-align: left;
+      Margin-top: 40px;
+    }
+
+    .skill {
+      Margin-bottom: 20px;
+    }
+
+    .skill span {
+      Display: block;
+      Font-weight: bold;
+      Margin-bottom: 6px;
+    }
+
+    .bar {
+      Background: #1a1a30;
+      Border-radius: 20px;
+      Overflow: hidden;
+    }
+
+    .bar div {
+      Height: 14px;
+      Width: 0;
+      Border-radius: 20px;
+      Background: linear-gradient(90deg, #6a00f4, #00d4ff);
+      Transition: width 1.3s ease-in-out;
+    }
+
+    /* ==== EXPERIENCE ==== */
+    .experience, .education, .certificates {
+      Display: grid;
+      Gap: 25px;
+      Margin-top: 40px;
+    }
+
+    .exp-card {
+      Background: #171733;
+      Border-radius: 15px;
+      Padding: 20px;
+      Text-align: left;
+      Transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .exp-card:hover {
+      Transform: translateY(-8px);
+      Box-shadow: 0 0 25px #00d4ff;
+    }
+
+    .exp-card h3 {
+      Color: #00d4ff;
+      Margin-bottom: 10px;
+    }
+
+    /* ==== PROJECTS ==== */
+    .projects {
+      Display: grid;
+      Grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      Gap: 25px;
+      Margin-top: 40px;
+    }
+
+    .project {
+      Background: #1b1b3d;
+      Border-radius: 15px;
+      Padding: 20px;
+      Transition: 0.4s;
+    }
+
+    .project:hover {
+      Transform: translateY(-10px);
+      Box-shadow: 0 0 25px #00d4ff;
+    }
+
+    .project h3 {
+      Color: #00d4ff;
+      Margin-bottom: 10px;
+    }
+
+    /* ==== CONTACT ==== */
+    .contact {
+      Background: #111122;
+      Border-top: 2px solid #00d4ff;
+      Border-radius: 25px 25px 0 0;
+      Padding-bottom: 60px;
+    }
+
+    Form {
+      Max-width: 500px;
+      Margin: 25px auto;
+      Display: flex;
+      Flex-direction: column;
+      Gap: 15px;
+    }
+
+    Input, textarea {
+      Padding: 12px;
+      Border: none;
+      Border-radius: 10px;
+      Background: #1e1e3a;
+      Color: #fff;
+    }
+
+    Button {
+      Background: linear-gradient(90deg, #6a00f4, #00d4ff);
+      Border: none;
+      Padding: 12px;
+      Border-radius: 10px;
+      Color: #fff;
+      Font-size: 16px;
+      Cursor: pointer;
+      Transition: transform 0.3s;
+    }
+
+    Button:hover {
+      Transform: scale(1.05);
+    }
+
+    Footer {
+      Background: #0b0b16;
+      Text-align: center;
+      Padding: 20px;
+      Color: #666;
+      Font-size: 14px;
+    }
+
+    #toTop {
+      Position: fixed;
+      Bottom: 25px;
+      Left: 25px;
+      Background: #00d4ff;
+      Color: #fff;
+      Border: none;
+      Border-radius: 50%;
+      Width: 45px;
+      Height: 45px;
+      Font-size: 22px;
+      Cursor: pointer;
+      Display: none;
+      Transition: 0.3s;
+      Box-shadow: 0 0 20px #00d4ff;
+    }
+
+    #toTop:hover {
+      Transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="gg.jpg" alt="صورة شخصية">
+    <h1> غرام  عبدالسلام</h1>
+    <p>مطور ويب محترف | Web Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">نبذة</a>
+    <a href="#skills">المهارات</a>
+    <a href="#experience">الخبرات</a>
+    <a href="#education">التعليم</a>
+    <a href="#projects">المشاريع</a>
+    <a href="#certificates">الشهادات</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+
+  <section id="about">
+    <h2>نبذة عني</h2>
+    <p>
+      أنا مطور ويب شغوف بإنشاء مواقع وتطبيقات حديثة وسهلة الاستخدام. 
+      أتميز بالاهتمام بالتفاصيل، وأعمل على تطوير حلول تقنية عالية الجودة تلبي احتياجات المستخدم.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>المهارات التقنية</h2>
+    <div class="skills">
+      <div class="skill"><span>HTML / CSS</span><div class="bar"><div data-width="95%"></div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="bar"><div data-width="90%"></div></div></div>
+      <div class="skill"><span>Python</span><div class="bar"><div data-width="80%"></div></div></div>
+      <div class="skill"><span>React.js</span><div class="bar"><div data-width="70%"></div></div></div>
+      <div class="skill"><span>Oracle SQL</span><div class="bar"><div data-width="85%"></div></div></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>الخبرات العملية</h2>
+    <div class="experience">
+      <div class="exp-card">
+        <h3>مطور واجهات ويب - شركة التقنية الحديثة</h3>
+        <p>تصميم وتطوير مواقع تفاعلية باستخدام HTML وCSS وJavaScript وتحسين تجربة المستخدم.</p>
+      </div>
+      <div class="exp-card">
+        <h3>مبرمج نظم قواعد بيانات – Oracle</h3>
+        <p>إدارة قواعد البيانات وتصميم الجداول والربط بينها لضمان دقة المعلومات.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>التعليم</h2>
+    <div class="education">
+      <div class="exp-card">
+        <h3>بكالوريوس علوم الحاسوب</h3>
+        <p>جامعة الحكمة – قسم تقنية المعلومات</p>
+      </div>
+      <div class="exp-card">
+        <h3>دورة مطور ويب كامل</h3>
+        <p>منصة Udemy – تعلم HTML, CSS, JS, وReact.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>الشهادات</h2>
+    <div class="certificates">
+      <div class="exp-card">
+        <h3>شهادة جافاسكربت المتقدمة</h3>
+        <p>معتمدة من FreeCodeCamp</p>
+      </div>
+      <div class="exp-card">
+        <h3>شهادة تصميم واجهات المستخدم</h3>
+        <p>معتمدة من Coursera</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>المشاريع</h2>
+    <div class="projects">
+      <div class="project"><h3>📚 نظام إدارة مدرسة</h3><p>لوحة تحكم لإدارة الطلاب والمعلمين والدرجات.</p></div>
+      <div class="project"><h3>🛒 متجر إلكتروني</h3><p>متجر يعرض المنتجات مع نظام عربة شراء ودفع.</p></div>
+      <div class="project"><h3>✈️ نظام حجز رحلات</h3><p>مشروع لإدارة بيانات الركاب والطائرات والمواعيد.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>تواصل معي</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="الاسم الكامل" required>
+      <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+      <textarea id="message" rows="4" placeholder="اكتب رسالتك..." required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+    <p>📱 واتساب: <a href="https://wa.me/9677777" target="_blank" style="color:#00d4ff;">+967777</a></p>
+  </section>
+
+  <footer>
+    © 2025 جميع الحقوق محفوظة –  غرام عبدالسلام
+  </footer>
+
+  <button id="toTop">↑</button>
+
+  <script>
+    // تحريك خطوط المهارات
+    Window.addEventListener("scroll", () => {
+      Document.querySelectorAll(".bar div").forEach(bar => {
+        Const rect = bar.getBoundingClientRect();
+        If (rect.top < window.innerHeight – 100) {
+          Bar.style.width = bar.getAttribute("data-width");
+        }
+      });
+    });
+
+    // زر العودة للأعلى
+    Const toTop = document.getElementById("toTop");
+    Window.addEventListener("scroll", () => {
+      toTop.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+    toTop.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
+    // إرسال الرسالة (محاكاة)
+    Function sendMessage€ {
+      e.preventDefault();
+      alert("✅ تم إرسال رسالتك بنجاح! شكراً لتواصلك ❤️");
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
+
+
+
